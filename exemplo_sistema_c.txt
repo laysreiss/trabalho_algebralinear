@@ -1,0 +1,4 @@
+# Exemplo - sistema (c) da prova (é IMPOSSÍVEL / SI)
+y + x = 1
+2x + 2y = 2
+3y + 3x = 5

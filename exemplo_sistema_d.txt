@@ -1,0 +1,4 @@
+# Exemplo - sistema (d) da prova (SPD - solução única)
+y + x + z = 2
+z + 2x - y = -1
+3y + 2z - x = 3
